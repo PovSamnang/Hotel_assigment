@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "378296397641",
+    "project_id": "flutterassignment-30064",
+    "storage_bucket": "flutterassignment-30064.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:378296397641:android:e441ae77c8cc815af93498",
+        "android_client_info": {
+          "package_name": "com.example.hotel_ass"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCZI-7CDwm7qtryFiZLJ9zmAFbl-x4RVjw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
